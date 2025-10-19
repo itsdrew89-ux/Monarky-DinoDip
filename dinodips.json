@@ -1,0 +1,663 @@
+{
+  "DinoDipConfig": {
+    "alwaysallowtaming": [
+      "/Game/PrimalEarth/Dinos/Achatina/Achatina_Character_BP.Achatina_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Anglerfish/Anglerfish_Character_BP.Anglerfish_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Ankylosaurus/Ankylosaurus_Character_BP.Ankylosaurus_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Araneo/Araneo_Character_BP.Araneo_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Archaeopteryx/Archaeopteryx_Character_BP.Archaeopteryx_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Arthropleura/Arthropleura_Character_BP.Arthropleura_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Baryonyx/Baryonyx_Character_BP.Baryonyx_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Basilosaurus/Basilosaurus_Character_BP.Basilosaurus_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Basilisk/Basilisk_Character_BP.Basilisk_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Beelzebufo/Beelzebufo_Character_BP.Beelzebufo_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Brontosaurus/Brontosaurus_Character_BP.Brontosaurus_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Bulbdog/Bulbdog_Character_BP.Bulbdog_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Carbonemys/Carbonemys_Character_BP.Carbonemys_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Carnotaurus/Carnotaurus_Character_BP.Carnotaurus_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Castoroides/Castoroides_Character_BP.Castoroides_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Chalicotherium/Chalicotherium_Character_BP.Chalicotherium_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Coelacanth/Coelacanth_Character_BP.Coelacanth_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Compy/Compy_Character_BP.Compy_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Dodo/Dodo_Character_BP.Dodo_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Dimetrodon/Dimetrodon_Character_BP.Dimetrodon_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Diplocaulus/Diplocaulus_Character_BP.Diplocaulus_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/DireBear/DireBear_Character_BP.DireBear_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Direwolf/Direwolf_Character_BP.Direwolf_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Doedicurus/Doedicurus_Character_BP.Doedicurus_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Dunkleosteus/Dunkleosteus_Character_BP.Dunkleosteus_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Electrophorus/Electrophorus_Character_BP.Electrophorus_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Equus/Equus_Character_BP.Equus_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Gallimimus/Gallimimus_Character_BP.Gallimimus_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Giganotosaurus/Giganotosaurus_Character_BP.Giganotosaurus_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Gigantopithecus/Gigantopithecus_Character_BP.Gigantopithecus_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Griffin/Griffin_Character_BP.Griffin_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Hyaenodon/Hyaenodon_Character_BP.Hyaenodon_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Iguanodon/Iguanodon_Character_BP.Iguanodon_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Ichthyosaurus/Ichthyosaurus_Character_BP.Ichthyosaurus_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Kairuku/Kairuku_Character_BP.Kairuku_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Kentrosaurus/Kentrosaurus_Character_BP.Kentrosaurus_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Leedsichthys/Leedsichthys_Character_BP.Leedsichthys_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Lithornis/Lithornis_Character_BP.Lithornis_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Mammoth/Mammoth_Character_BP.Mammoth_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Manta/Manta_Character_BP.Manta_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Megaloceros/Megaloceros_Character_BP.Megaloceros_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Megalodon/Megalodon_Character_BP.Megalodon_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Megalosaurus/Megalosaurus_Character_BP.Megalosaurus_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Megalania/Megalania_Character_BP.Megalania_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Microraptor/Microraptor_Character_BP.Microraptor_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Mosasaurus/Mosasaurus_Character_BP.Mosasaurus_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Moro/Moro_Character_BP.Moro_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Moschops/Moschops_Character_BP.Moschops_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Mosaic/Mosaic_Character_BP.Mosaic_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Nasutoceratops/Nasutoceratops_Character_BP.Nasutoceratops_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Ovis/Ovis_Character_BP.Ovis_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Onyc/Onyc_Character_BP.Onyc_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Otter/Otter_Character_BP.Otter_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Ostertag/Ostertag_Character_BP.Ostertag_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Ouroboros/Ouroboros_Character_BP.Ouroboros_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Paraceratherium/Paraceratherium_Character_BP.Paraceratherium_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Paracer/Paracer_Character_BP.Paracer_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Parasaur/Parasaur_Character_BP.Parasaur_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Pegomastax/Pegomastax_Character_BP.Pegomastax_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Phiomia/Phiomia_Character_BP.Phiomia_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Procoptodon/Procoptodon_Character_BP.Procoptodon_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Purlovia/Purlovia_Character_BP.Purlovia_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Pulmonoscorpius/Pulmonoscorpius_Character_BP.Pulmonoscorpius_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Quetzalcoatlus/Quetzalcoatlus_Character_BP.Quetzalcoatlus_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Raptor/Raptor_Character_BP.Raptor_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Rex/Rex_Character_BP.Rex_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Rhinoceros/Rhinoceros_Character_BP.Rhinoceros_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Roc/Roc_Character_BP.Roc_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/RollRat/RollRat_Character_BP.RollRat_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Sabertooth/Sabertooth_Character_BP.Sabertooth_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/SabertoothTiger/SabertoothTiger_Character_BP.SabertoothTiger_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Sarcosuchus/Sarcosuchus_Character_BP.Sarcosuchus_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/SabertoothSalamander/SabertoothSalamander_Character_BP.SabertoothSalamander_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Sarco/Sarco_Character_BP.Sarco_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Spinosaurus/Spinosaurus_Character_BP.Spinosaurus_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Stegosaurus/Stegosaurus_Character_BP.Stegosaurus_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Therizinosaurus/Therizinosaurus_Character_BP.Therizinosaurus_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Titanomyrma/Titanomyrma_Character_BP.Titanomyrma_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Troodon/Troodon_Character_BP.Troodon_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Triceratops/Triceratops_Character_BP.Triceratops_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Tapejara/Tapejara_Character_BP.Tapejara_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Titanosaur/Titanosaur_Character_BP.Titanosaur_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Trike/Trike_Character_BP.Trike_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Thylacoleo/Thylacoleo_Character_BP.Thylacoleo_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Tusoteuthis/Tusoteuthis_Character_BP.Tusoteuthis_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/TekRex/TekRex_Character_BP.TekRex_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/ThornyDragon/ThornyDragon_Character_BP.ThornyDragon_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Trilobite/Trilobite_Character_BP.Trilobite_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Velonasaur/Velonasaur_Character_BP.Velonasaur_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Velociraptor/Velociraptor_Character_BP.Velociraptor_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Yutyrannus/Yutyrannus_Character_BP.Yutyrannus_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Wyvern/Wyvern_Character_BP.Wyvern_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/WyvernFire/WyvernFire_Character_BP.WyvernFire_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/WyvernIce/WyvernIce_Character_BP.WyvernIce_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/WyvernLightning/WyvernLightning_Character_BP.WyvernLightning_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/WyvernPoison/WyvernPoison_Character_BP.WyvernPoison_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/WyvernCrystal/WyvernCrystal_Character_BP.WyvernCrystal_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Xiphactinus/Xiphactinus_Character_BP.Xiphactinus_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/AlphaRex/AlphaRex_Character_BP.AlphaRex_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/AlphaRaptor/AlphaRaptor_Character_BP.AlphaRaptor_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/RockDrake/RockDrake_Character_BP.RockDrake_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Penguin/Penguin_Character_BP.Penguin_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/PenguinEmu/PenguinEmu_Character_BP.PenguinEmu_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Phoenix/Phoenix_Character_BP.Phoenix_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/PortalCreature/PortalCreature_Character_BP.PortalCreature_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Minititan/Minititan_Character_BP.Minititan_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Magmasaur/Magmasaur_Character_BP.Magmasaur_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Gasbags/Gasbags_Character_BP.Gasbags_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/BasiliskAberrant/BasiliskAberrant_Character_BP.BasiliskAberrant_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Karkinos/Karkinos_Character_BP.Karkinos_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Amargasaurus/Amargasaurus_Character_BP.Amargasaurus_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Therizino/Therizino_Character_BP.Therizino_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Allosaurus/Allosaurus_Character_BP.Allosaurus_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Direbear/Direbear_Character_BP.Direbear_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Dyche/Dyche_Character_BP.Dyche_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Blob/Blob_Character_BP.Blob_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Glowbug/Glowbug_Character_BP.Glowbug_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/FjordurDino1/FjordurDino1_Character_BP.FjordurDino1_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/FjordurDino2/FjordurDino2_Character_BP.FjordurDino2_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Shinehorn/Shinehorn_Character_BP.Shinehorn_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/BulbdogShine/BulbdogShine_Character_BP.BulbdogShine_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Lymantria/Lymantria_Character_BP.Lymantria_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Deinonychus/Deinonychus_Character_BP.Deinonychus_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Ankylo/Ankylo_Character_BP.Ankylo_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Doed/Doed_Character_BP.Doed_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Carno/Carno_Character_BP.Carno_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Dilo/Dilo_Character_BP.Dilo_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Carbo/Carbo_Character_BP.Carbo_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/Pachy/Pachy_Character_BP.Pachy_Character_BP_C",
+      "/Game/PrimalEarth/Dinos/RexAlpha/RexAlpha_Character_BP.RexAlpha_Character_BP_C"
+    ],
+    "weeksarrays": [
+      {
+        "weekforoptions": [
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Achatina/Achatina_Character_BP.Achatina_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Anglerfish/Anglerfish_Character_BP.Anglerfish_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Ankylosaurus/Ankylosaurus_Character_BP.Ankylosaurus_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Araneo/Araneo_Character_BP.Araneo_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Archaeopteryx/Archaeopteryx_Character_BP.Archaeopteryx_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Arthropleura/Arthropleura_Character_BP.Arthropleura_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Baryonyx/Baryonyx_Character_BP.Baryonyx_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Basilosaurus/Basilosaurus_Character_BP.Basilosaurus_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Basilisk/Basilisk_Character_BP.Basilisk_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Beelzebufo/Beelzebufo_Character_BP.Beelzebufo_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Brontosaurus/Brontosaurus_Character_BP.Brontosaurus_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Bulbdog/Bulbdog_Character_BP.Bulbdog_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Carbonemys/Carbonemys_Character_BP.Carbonemys_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Carnotaurus/Carnotaurus_Character_BP.Carnotaurus_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Castoroides/Castoroides_Character_BP.Castoroides_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Chalicotherium/Chalicotherium_Character_BP.Chalicotherium_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Coelacanth/Coelacanth_Character_BP.Coelacanth_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Compy/Compy_Character_BP.Compy_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Dodo/Dodo_Character_BP.Dodo_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Dimetrodon/Dimetrodon_Character_BP.Dimetrodon_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Diplocaulus/Diplocaulus_Character_BP.Diplocaulus_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/DireBear/DireBear_Character_BP.DireBear_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Direwolf/Direwolf_Character_BP.Direwolf_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Doedicurus/Doedicurus_Character_BP.Doedicurus_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Dunkleosteus/Dunkleosteus_Character_BP.Dunkleosteus_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Electrophorus/Electrophorus_Character_BP.Electrophorus_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Equus/Equus_Character_BP.Equus_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Gallimimus/Gallimimus_Character_BP.Gallimimus_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Giganotosaurus/Giganotosaurus_Character_BP.Giganotosaurus_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Gigantopithecus/Gigantopithecus_Character_BP.Gigantopithecus_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Griffin/Griffin_Character_BP.Griffin_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Hyaenodon/Hyaenodon_Character_BP.Hyaenodon_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Iguanodon/Iguanodon_Character_BP.Iguanodon_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Ichthyosaurus/Ichthyosaurus_Character_BP.Ichthyosaurus_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Kairuku/Kairuku_Character_BP.Kairuku_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Kentrosaurus/Kentrosaurus_Character_BP.Kentrosaurus_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Leedsichthys/Leedsichthys_Character_BP.Leedsichthys_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Lithornis/Lithornis_Character_BP.Lithornis_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Mammoth/Mammoth_Character_BP.Mammoth_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Manta/Manta_Character_BP.Manta_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Megaloceros/Megaloceros_Character_BP.Megaloceros_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Megalodon/Megalodon_Character_BP.Megalodon_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Megalosaurus/Megalosaurus_Character_BP.Megalosaurus_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Megalania/Megalania_Character_BP.Megalania_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Microraptor/Microraptor_Character_BP.Microraptor_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Mosasaurus/Mosasaurus_Character_BP.Mosasaurus_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Moro/Moro_Character_BP.Moro_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Moschops/Moschops_Character_BP.Moschops_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Mosaic/Mosaic_Character_BP.Mosaic_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Nasutoceratops/Nasutoceratops_Character_BP.Nasutoceratops_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Ovis/Ovis_Character_BP.Ovis_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Onyc/Onyc_Character_BP.Onyc_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Otter/Otter_Character_BP.Otter_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Ostertag/Ostertag_Character_BP.Ostertag_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Ouroboros/Ouroboros_Character_BP.Ouroboros_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Paraceratherium/Paraceratherium_Character_BP.Paraceratherium_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Paracer/Paracer_Character_BP.Paracer_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Parasaur/Parasaur_Character_BP.Parasaur_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Pegomastax/Pegomastax_Character_BP.Pegomastax_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Phiomia/Phiomia_Character_BP.Phiomia_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Procoptodon/Procoptodon_Character_BP.Procoptodon_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Purlovia/Purlovia_Character_BP.Purlovia_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Pulmonoscorpius/Pulmonoscorpius_Character_BP.Pulmonoscorpius_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Quetzalcoatlus/Quetzalcoatlus_Character_BP.Quetzalcoatlus_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Raptor/Raptor_Character_BP.Raptor_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Rex/Rex_Character_BP.Rex_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Rhinoceros/Rhinoceros_Character_BP.Rhinoceros_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Roc/Roc_Character_BP.Roc_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/RollRat/RollRat_Character_BP.RollRat_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Sabertooth/Sabertooth_Character_BP.Sabertooth_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/SabertoothTiger/SabertoothTiger_Character_BP.SabertoothTiger_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Sarcosuchus/Sarcosuchus_Character_BP.Sarcosuchus_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/SabertoothSalamander/SabertoothSalamander_Character_BP.SabertoothSalamander_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Sarco/Sarco_Character_BP.Sarco_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Spinosaurus/Spinosaurus_Character_BP.Spinosaurus_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Stegosaurus/Stegosaurus_Character_BP.Stegosaurus_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Therizinosaurus/Therizinosaurus_Character_BP.Therizinosaurus_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Titanomyrma/Titanomyrma_Character_BP.Titanomyrma_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Troodon/Troodon_Character_BP.Troodon_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Triceratops/Triceratops_Character_BP.Triceratops_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Tapejara/Tapejara_Character_BP.Tapejara_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Titanosaur/Titanosaur_Character_BP.Titanosaur_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Trike/Trike_Character_BP.Trike_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Thylacoleo/Thylacoleo_Character_BP.Thylacoleo_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Tusoteuthis/Tusoteuthis_Character_BP.Tusoteuthis_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/TekRex/TekRex_Character_BP.TekRex_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/ThornyDragon/ThornyDragon_Character_BP.ThornyDragon_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Trilobite/Trilobite_Character_BP.Trilobite_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Velonasaur/Velonasaur_Character_BP.Velonasaur_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Velociraptor/Velociraptor_Character_BP.Velociraptor_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Yutyrannus/Yutyrannus_Character_BP.Yutyrannus_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Wyvern/Wyvern_Character_BP.Wyvern_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/WyvernFire/WyvernFire_Character_BP.WyvernFire_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/WyvernIce/WyvernIce_Character_BP.WyvernIce_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/WyvernLightning/WyvernLightning_Character_BP.WyvernLightning_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/WyvernPoison/WyvernPoison_Character_BP.WyvernPoison_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/WyvernCrystal/WyvernCrystal_Character_BP.WyvernCrystal_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Xiphactinus/Xiphactinus_Character_BP.Xiphactinus_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/AlphaRex/AlphaRex_Character_BP.AlphaRex_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/AlphaRaptor/AlphaRaptor_Character_BP.AlphaRaptor_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/RockDrake/RockDrake_Character_BP.RockDrake_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Penguin/Penguin_Character_BP.Penguin_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/PenguinEmu/PenguinEmu_Character_BP.PenguinEmu_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Phoenix/Phoenix_Character_BP.Phoenix_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/PortalCreature/PortalCreature_Character_BP.PortalCreature_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Minititan/Minititan_Character_BP.Minititan_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Magmasaur/Magmasaur_Character_BP.Magmasaur_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Gasbags/Gasbags_Character_BP.Gasbags_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/BasiliskAberrant/BasiliskAberrant_Character_BP.BasiliskAberrant_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Karkinos/Karkinos_Character_BP.Karkinos_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Amargasaurus/Amargasaurus_Character_BP.Amargasaurus_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Therizino/Therizino_Character_BP.Therizino_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Allosaurus/Allosaurus_Character_BP.Allosaurus_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Direbear/Direbear_Character_BP.Direbear_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Dyche/Dyche_Character_BP.Dyche_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Blob/Blob_Character_BP.Blob_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Glowbug/Glowbug_Character_BP.Glowbug_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/FjordurDino1/FjordurDino1_Character_BP.FjordurDino1_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/FjordurDino2/FjordurDino2_Character_BP.FjordurDino2_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Shinehorn/Shinehorn_Character_BP.Shinehorn_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/BulbdogShine/BulbdogShine_Character_BP.BulbdogShine_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Lymantria/Lymantria_Character_BP.Lymantria_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Deinonychus/Deinonychus_Character_BP.Deinonychus_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Ankylo/Ankylo_Character_BP.Ankylo_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Doed/Doed_Character_BP.Doed_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Carno/Carno_Character_BP.Carno_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Dilo/Dilo_Character_BP.Dilo_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Carbo/Carbo_Character_BP.Carbo_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/Pachy/Pachy_Character_BP.Pachy_Character_BP_C",
+            "chancetodrop": 0.9
+          },
+          {
+            "dino": "/Game/PrimalEarth/Dinos/RexAlpha/RexAlpha_Character_BP.RexAlpha_Character_BP_C",
+            "chancetodrop": 0.9
+          }
+        ],
+        "dipstogive": 2
+      }
+    ]
+  }
+}
